@@ -1,2 +1,6 @@
+models/
+data/
 *.pth
-models/road_segmentation_unet.pth
+*.pt
+__pycache__/
+*.pyc
